@@ -27,7 +27,7 @@ PS> $path = Get-Location
 PS> [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
 # Download installer
-PS> Invoke-Webrequest -Uri https://github.com/erwijet/Gif-Maker/releases/download/1.0.0/ClickOnce.Installer.zip -Outfile 'install.zip'
+PS> Invoke-WebRequest -Uri https://github.com/erwijet/Gif-Maker/releases/download/v1.0.0/ClickOnce.Installer.zip -Outfile 'install.zip'
 
 PS> Expand-Archive -LiteralPath $path/install.zip -DestinationPath ClickOnce
 PS> cd ClickOnce/ClickOnce.installer
