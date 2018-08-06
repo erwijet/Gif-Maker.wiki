@@ -34,4 +34,4 @@ PS> cd ClickOnce/ClickOnce.installer
 PS> start setup.exe
 ```
 
-The following script can be downloaded [here]()
+The following script can be downloaded [here](https://github.com/erwijet/Gif-Maker/releases/download/v1.0.0/GifMaker_Powershell_Installer.ps1).
